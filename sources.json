@@ -1,21 +1,21 @@
 {
-  "version": "0.0.1798358444-gba1ebc",
+  "version": "0.0.1798387238-g7f29fe",
   "sources": {
     "aarch64-darwin": {
-      "url": "https://static.ampcode.com/cli/0.0.1798358444-gba1ebc/amp-darwin-arm64",
-      "hash": "sha256-DzvdOhNhiYEkP6m4a32ePE26whqvSgMbbeCX0w6XFE0="
+      "url": "https://static.ampcode.com/cli/0.0.1798387238-g7f29fe/amp-darwin-arm64",
+      "hash": "sha256-c/BeTjzCO0d/HfOTRJYnkGvE3kaWYUoKLZwLpY/WT/8="
     },
     "x86_64-darwin": {
-      "url": "https://static.ampcode.com/cli/0.0.1798358444-gba1ebc/amp-darwin-x64",
-      "hash": "sha256-nKNA4hdNk6Zq0M2Drbx5toBTdN8VeiLBE/aO9GROEIU="
+      "url": "https://static.ampcode.com/cli/0.0.1798387238-g7f29fe/amp-darwin-x64",
+      "hash": "sha256-CmpwHg64uFr6nFK0S+BXWD9uENcflhZfICQGG48z67s="
     },
     "aarch64-linux": {
-      "url": "https://static.ampcode.com/cli/0.0.1798358444-gba1ebc/amp-linux-arm64",
-      "hash": "sha256-Cx28IgDRR2bT/xMYSypUQSPLYG3zsVkzwbO2jABMPK0="
+      "url": "https://static.ampcode.com/cli/0.0.1798387238-g7f29fe/amp-linux-arm64",
+      "hash": "sha256-eIYYz+pNgwnuIclx7EALXWPnvMyHPkMTfLdVUHLn9DU="
     },
     "x86_64-linux": {
-      "url": "https://static.ampcode.com/cli/0.0.1798358444-gba1ebc/amp-linux-x64",
-      "hash": "sha256-6bK850ISnzTApPAkdUa3CDvY1r6RzKBPrYIsoDsLhhg="
+      "url": "https://static.ampcode.com/cli/0.0.1798387238-g7f29fe/amp-linux-x64",
+      "hash": "sha256-AVi7lCNRS2G85LyrnSizE+DuU+kUcBcezVtKerg16Bs="
     }
   }
 }
